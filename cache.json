@@ -1,0 +1,241 @@
+{
+  "distances": [
+    {
+      "origin": "Mumbai",
+      "destination": "Pune",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Guwahati",
+      "destination": "Delhi",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Kochi",
+      "destination": "Bengaluru",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Delhi",
+      "destination": "Shimla",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Mumbai",
+      "destination": "Udaipur",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Kolkata",
+      "destination": "Chennai",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Pune",
+      "destination": "Ahmedabad",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Jaipur",
+      "destination": "Delhi",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Chandigarh",
+      "destination": "Mumbai",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Delhi",
+      "destination": "Kochi",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Mumbai",
+      "destination": "Guwahati",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Srinagar",
+      "destination": "Chennai",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Ludhiana",
+      "destination": "Kochi",
+      "distance_km": 800,
+      "duration_hours": 13
+    },
+    {
+      "origin": "Delhi",
+      "destination": "Mumbai",
+      "distance_km": 1400,
+      "duration_hours": 31
+    },
+    {
+      "origin": "Mumbai",
+      "destination": "Ludhiana",
+      "distance_km": 1200,
+      "duration_hours": 27
+    },
+    {
+      "origin": "Chennai",
+      "destination": "Bengaluru",
+      "distance_km": 350,
+      "duration_hours": 8
+    },
+    {
+      "origin": "Delhi",
+      "destination": "Bengaluru",
+      "distance_km": 2100,
+      "duration_hours": 47
+    },
+    {
+      "origin": "Mumbai",
+      "destination": "Chennai",
+      "distance_km": 1300,
+      "duration_hours": 29
+    },
+    {
+      "origin": "Delhi",
+      "destination": "Chennai",
+      "distance_km": 2200,
+      "duration_hours": 49
+    },
+    {
+      "origin": "Kolkata",
+      "destination": "Mumbai",
+      "distance_km": 2000,
+      "duration_hours": 44
+    },
+    {
+      "origin": "Hyderabad",
+      "destination": "Mumbai",
+      "distance_km": 700,
+      "duration_hours": 16
+    },
+    {
+      "origin": "Pune",
+      "destination": "Delhi",
+      "distance_km": 1500,
+      "duration_hours": 33
+    },
+    {
+      "origin": "Ahmedabad",
+      "destination": "Delhi",
+      "distance_km": 950,
+      "duration_hours": 21
+    }
+  ],
+  "weather": [
+    {
+      "city": "Guwahati",
+      "description": "heavy rain",
+      "main": "Rain",
+      "temperature": 24
+    },
+    {
+      "city": "Kochi",
+      "description": "heavy rain",
+      "main": "Rain",
+      "temperature": 26
+    },
+    {
+      "city": "Shimla",
+      "description": "clear sky",
+      "main": "Clear",
+      "temperature": 25
+    },
+    {
+      "city": "Udaipur",
+      "description": "clear sky",
+      "main": "Clear",
+      "temperature": 25
+    },
+    {
+      "city": "Ahmedabad",
+      "description": "partly cloudy",
+      "main": "Clouds",
+      "temperature": 29
+    },
+    {
+      "city": "Jaipur",
+      "description": "clear sky",
+      "main": "Clear",
+      "temperature": 25
+    },
+    {
+      "city": "Chandigarh",
+      "description": "clear sky",
+      "main": "Clear",
+      "temperature": 25
+    },
+    {
+      "city": "Srinagar",
+      "description": "raining",
+      "main": "Rain",
+      "temperature": 15
+    },
+    {
+      "city": "Delhi",
+      "description": "clear sky",
+      "main": "Clear",
+      "temperature": 25
+    },
+    {
+      "city": "Mumbai",
+      "description": "light rain",
+      "main": "Rain",
+      "temperature": 28
+    },
+    {
+      "city": "Bengaluru",
+      "description": "partly cloudy",
+      "main": "Clouds",
+      "temperature": 22
+    },
+    {
+      "city": "Chennai",
+      "description": "sunny",
+      "main": "Clear",
+      "temperature": 30
+    },
+    {
+      "city": "Kolkata",
+      "description": "overcast",
+      "main": "Clouds",
+      "temperature": 26
+    },
+    {
+      "city": "Hyderabad",
+      "description": "clear sky",
+      "main": "Clear",
+      "temperature": 27
+    },
+    {
+      "city": "Pune",
+      "description": "light rain",
+      "main": "Rain",
+      "temperature": 24
+    },
+    {
+      "city": "Ludhiana",
+      "description": "heavy rain",
+      "main": "Rain",
+      "temperature": 20
+    }
+  ],
+  "lastUpdated": "2025-09-09T00:48:01.663Z"
+}
